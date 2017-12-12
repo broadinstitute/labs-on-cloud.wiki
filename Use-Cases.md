@@ -5,6 +5,9 @@ Scalable Storage
 Transfering Data
 - from on-premise to the system.
 - intra-cloud
+- LIMS system
+
+Interacting with LIMS systems
 
 Downloading data
 - Downloading large data
@@ -24,6 +27,12 @@ Permissions
 - Shared
 - Shared with no download
 - Embargos
+
+Data Security
+- FISMA Moderate Space
+
+Back-ups
+Data Recovery
 
 File Search
 Study Search
