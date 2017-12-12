@@ -1,26 +1,26 @@
-Use Cases
+# Use Cases
 
-Scalable Storage
+## Scalable Storage
 
-Transfering Data
+## Transfering Data
 - from on-premise to the system.
 - intra-cloud
 - LIMS system
 
-Interacting with LIMS systems
+## Interacting with LIMS systems
 
-Downloading data
+## Downloading data
 - Downloading large data
 - Downloading many data
 - Downloading few/small data
 - Partial downloading/range request
 
-Running Analysis
+## Running Analysis
 - Interactive Analysis
 - Visualization
 - Visual Analysis
 
-Permissions
+## Permissions
 - Private
 - Public
 - Groups
@@ -28,20 +28,20 @@ Permissions
 - Shared with no download
 - Embargos
 
-Data Security
+## Data Security
 - FISMA Moderate Space
 
-Back-ups
-Data Recovery
+## Back-ups
+## Data Recovery
 
-File Search
-Study Search
+## File Search
+## Study Search
 
-Standardized Environments
-Software Install
+## Standardized Environments
+## Software Install
 
-Help Pages
-Contact Pages
+## Help Pages
+## Contact Pages
 
-Biological Reference Store
-Reference Installation
+## Biological Reference Store
+## Reference Installation
